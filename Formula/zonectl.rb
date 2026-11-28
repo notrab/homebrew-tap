@@ -3,28 +3,28 @@
 class Zonectl < Formula
   desc "One CLI for DNS across every registrar your domains and your clients' domains are at"
   homepage "https://github.com/notrab/zonectl"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/notrab/zonectl/releases/download/v0.1.0/zonectl-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "20e0ba325dbefac97f11b9a41f7d9fa40d3b705f2557ca762f72fda604abcbea"
+      url "https://github.com/notrab/zonectl/releases/download/v0.1.1/zonectl-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e25792c7a0bd7834b7c58f44c6ae893695d5313185957784643ea5e45b95e4aa"
     end
     on_intel do
-      url "https://github.com/notrab/zonectl/releases/download/v0.1.0/zonectl-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a5352e2a3a8d1cc8f3c4fb6b1f2ac33da6c974792ee10d836c1013834e28079e"
+      url "https://github.com/notrab/zonectl/releases/download/v0.1.1/zonectl-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8eda3378a27db0a8a88e82a18ce5892ed1dde97a79eda1d12ea8d1c93ddd9301"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/notrab/zonectl/releases/download/v0.1.0/zonectl-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "477f1ced06d9dacbab03cc6a12bf24d6529dfaa6e873cd8d38c7b3acbc65c2df"
+      url "https://github.com/notrab/zonectl/releases/download/v0.1.1/zonectl-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "530a127a43526a33f6d86989c5206f3ca4ea75baefee2f3bba77cdbef2f25dc4"
     end
     on_intel do
-      url "https://github.com/notrab/zonectl/releases/download/v0.1.0/zonectl-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b9f2d6c1123ad713e4f523626e2ba85c1584cb50be7b2d278a66c16bf72175b6"
+      url "https://github.com/notrab/zonectl/releases/download/v0.1.1/zonectl-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "26544b69f76d11f2716612c471c0be24aff545ff4c836ed5eef6e7c297b7a171"
     end
   end
 
